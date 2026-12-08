@@ -1,87 +1,68 @@
 <div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · sisanmagar</sub></p>
-<h1>Sisan_Magar</h1>
-<h2>Product-minded developer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/sisanmagar">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/335024482?v=4" width="180" alt="Sisan_Magar GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>sisan-cdx</h1>
+<p><b>Newbie</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Newbie" alt="" /></a></p>
+<p><a href="https://github.com/sisan-cdx"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=sisan-cdx&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/sisan-cdx?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/sisan-cdx?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+## About
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>0 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1 contributions · 1 active days</p></td>
-</tr>
+<table>
+<tbody>
+<tr><td align="left"><b>Core stack</b></td><td align="left">Python</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">2 repositories · 0 stars · 14 contributions this year</td></tr>
+</tbody>
 </table>
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+## Featured projects
 
-<h2>Proof at a glance</h2>
+### <a href="https://github.com/sisan-cdx/mood-music">mood-music</a>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
+A simple program that suggest song/playlist according to mood typed(keywords)
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/sisan-cdx/mood-music">mood-music</a></td></tr>
+</tbody>
 </table>
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sisanmagar"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sisanmagar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F335024482%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=sisanmagar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F335024482%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Sisan_Magar GitHub proof metrics" />
-</picture></a>
-</p>
+### <a href="https://github.com/sisan-cdx/sisan-cdx">sisan-cdx</a>
 
-<h2>Selected work</h2>
-<p>Public projects are still being indexed. Pin a few repositories to turn this section into a concise proof portfolio.</p>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sisanmagar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F335024482%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=sisanmagar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F335024482%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Sisan_Magar technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
-</tr>
+<table>
+<tbody>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/sisan-cdx/sisan-cdx">sisan-cdx</a></td></tr>
+</tbody>
 </table>
 
-<h2>Consistency signal</h2>
+## Skills
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sisanmagar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F335024482%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sisanmagar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F335024482%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Sisan_Magar contribution activity" />
-</picture>
-</p>
+### Languages
 
-<hr />
+<p><img src="https://skillicons.dev/icons?i=python&theme=dark&perline=12" alt="Python" /></p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/sisanmagar">GitHub</a></td>
-</tr>
+## GitHub activity
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">14</td><td align="right">0 days</td><td align="right">1 day</td><td align="right">0</td><td align="right">2</td></tr>
+</tbody>
 </table>
 
-<p align="center"><sub>Sisan_Magar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sisanmagar">GitSkins</a></sub></p>
+<sub>Top languages</sub><br />
+<b>Python</b> 100%
+
+## Contact
+
+<a href="https://github.com/sisan-cdx">GitHub</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sisan-cdx">GitSkins</a></sub>
