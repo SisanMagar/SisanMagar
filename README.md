@@ -21,14 +21,6 @@
 
 ## Featured projects
 
-<div align="center">
-  <a href="https://github.com/SisanMagar?tab=repositories">
-    <img src="https://www.gitskins.com/api/projects?username=SisanMagar" alt="Projects List" />
-  </a>
-</div>
-
-<br />
-
 ### <a href="https://github.com/SisanMagar/PROJECT_NAME_1">Project 1 Title</a>
 
 Brief 1–2 sentence description of what the project does and the problem it solves.
@@ -53,15 +45,17 @@ Brief 1–2 sentence description of your second featured project.
 
 ## Skills
 
-<div align="center">
-  <a href="https://www.gitskins.com">
-    <img src="https://www.gitskins.com/api/languages?username=SisanMagar" alt="Language Stack" />
-  </a>
-</div>
-
-### Languages & Frameworks
+### Tech Stack
 
 <p><img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,git,github,linux&theme=dark&perline=12" alt="Tech Stack" /></p>
+
+### Most Used Languages (Auto-Updated from Public Repos)
+
+<div align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SisanMagar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="Top Languages" />
+  </a>
+</div>
 
 ## GitHub activity
 
@@ -74,5 +68,3 @@ Brief 1–2 sentence description of your second featured project.
 <a href="https://github.com/SisanMagar">GitHub</a> · <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> · <a href="mailto:YOUR_EMAIL">Email</a>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
-
-<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=SisanMagar">GitSkins</a></sub>
