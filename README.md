@@ -21,6 +21,14 @@
 
 ## Featured projects
 
+<div align="center">
+  <a href="https://github.com/SisanMagar?tab=repositories">
+    <img src="https://www.gitskins.com/api/projects?username=SisanMagar" alt="Projects List" />
+  </a>
+</div>
+
+<br />
+
 ### <a href="https://github.com/SisanMagar/PROJECT_NAME_1">Project 1 Title</a>
 
 Brief 1–2 sentence description of what the project does and the problem it solves.
@@ -44,6 +52,12 @@ Brief 1–2 sentence description of your second featured project.
 </table>
 
 ## Skills
+
+<div align="center">
+  <a href="https://www.gitskins.com">
+    <img src="https://www.gitskins.com/api/languages?username=SisanMagar" alt="Language Stack" />
+  </a>
+</div>
 
 ### Languages & Frameworks
 
