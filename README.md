@@ -57,7 +57,7 @@ Brief 1–2 sentence description of your second featured project.
 
 ## Contact
 
-<a href="https://github.com/SisanMagar">GitHub</a> · <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> · <a href="mailto:YOUR_EMAIL">Email</a>
+<a href="https://github.com/SisanMagar">GitHub</a> · <a href="[https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/sisan-magar-93b3a1336/)">LinkedIn</a> · <a href="mailto:sisanmagar09@gmail.com">Email</a>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
